@@ -1,0 +1,105 @@
+{
+ "night": "2026-12-02",
+ "sessions": [
+  {
+   "id": "887890842",
+   "in": "2026-12-03T06:03:24Z",
+   "n": "BigHero",
+   "out": "2026-12-03T06:03:55Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-03T06:11:00Z",
+   "n": "BigHero",
+   "out": "2026-12-03T06:11:08Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "1080094440",
+   "in": "2026-12-03T06:13:40Z",
+   "n": "Sheldor",
+   "out": "2026-12-03T09:00:23Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "837983112",
+   "in": "2026-12-03T06:13:53Z",
+   "n": "KaiZen",
+   "out": "2026-12-03T07:13:34Z",
+   "r": "NETWORK_DISCONNECT_TIMEDOUT"
+  },
+  {
+   "id": "156268658",
+   "in": "2026-12-03T06:14:09Z",
+   "n": "mcdreamy111",
+   "out": "2026-12-03T07:48:56Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "87305029",
+   "in": "2026-12-03T06:14:55Z",
+   "n": "Fraggy",
+   "out": "2026-12-03T09:00:27Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-03T06:15:07Z",
+   "n": "BigHero",
+   "out": "2026-12-03T09:00:24Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "335158966",
+   "in": "2026-12-03T06:19:23Z",
+   "n": "kiiiiiira",
+   "o": 1,
+   "out": "2026-12-03T09:00:45Z",
+   "r": ""
+  },
+  {
+   "id": "1075176373",
+   "in": "2026-12-03T06:21:24Z",
+   "n": "prasaadem",
+   "out": "2026-12-03T09:00:22Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "186183274",
+   "in": "2026-12-03T06:22:06Z",
+   "n": "whitefe@ther",
+   "out": "2026-12-03T09:00:26Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "894223678",
+   "in": "2026-12-03T06:27:45Z",
+   "n": "Stabber",
+   "out": "2026-12-03T09:00:29Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-03T06:28:04Z",
+   "n": "pichekistha",
+   "out": "2026-12-03T09:00:39Z",
+   "r": "NETWORK_DISCONNECT_TIMEDOUT"
+  },
+  {
+   "id": "867967831",
+   "in": "2026-12-03T07:12:00Z",
+   "n": "MAXROY",
+   "out": "2026-12-03T09:00:36Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  },
+  {
+   "id": "837983112",
+   "in": "2026-12-03T07:19:38Z",
+   "n": "KaiZen",
+   "out": "2026-12-03T09:00:27Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  }
+ ],
+ "v": 1
+}
