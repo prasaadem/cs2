@@ -1,0 +1,132 @@
+{
+ "night": "2026-12-05",
+ "sessions": [
+  {
+   "id": "1080094440",
+   "in": "2026-12-06T05:09:21Z",
+   "n": "Sheldor",
+   "out": "2026-12-06T05:09:35Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-06T05:27:07Z",
+   "n": "BigHero",
+   "out": "2026-12-06T05:27:20Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "104794797",
+   "in": "2026-12-06T05:33:50Z",
+   "n": "Pheonix",
+   "out": "2026-12-06T09:09:12Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-06T05:34:39Z",
+   "n": "BigHero",
+   "out": "2026-12-06T05:54:54Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-06T05:39:57Z",
+   "n": "pichekistha",
+   "out": "2026-12-06T05:40:57Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  },
+  {
+   "id": "1075176373",
+   "in": "2026-12-06T05:40:01Z",
+   "n": "prasaadem",
+   "out": "2026-12-06T09:09:08Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "1080094440",
+   "in": "2026-12-06T05:42:45Z",
+   "n": "Sheldor",
+   "out": "2026-12-06T09:09:11Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "837983112",
+   "in": "2026-12-06T05:43:38Z",
+   "n": "KaiZen",
+   "out": "2026-12-06T09:09:12Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "335158966",
+   "in": "2026-12-06T05:47:42Z",
+   "n": "kiiiiiira",
+   "out": "2026-12-06T05:58:34Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-06T05:50:59Z",
+   "n": "pichekistha",
+   "out": "2026-12-06T05:57:32Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "892155064",
+   "in": "2026-12-06T05:56:35Z",
+   "n": "Rat",
+   "out": "2026-12-06T09:09:13Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-06T05:59:59Z",
+   "n": "pichekistha",
+   "out": "2026-12-06T09:09:24Z",
+   "r": "NETWORK_DISCONNECT_TIMEDOUT"
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-06T06:04:16Z",
+   "n": "BigHero",
+   "out": "2026-12-06T08:50:19Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "335158966",
+   "in": "2026-12-06T06:11:08Z",
+   "n": "kiiiiiira",
+   "out": "2026-12-06T08:49:59Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  },
+  {
+   "id": "1080906432",
+   "in": "2026-12-06T06:15:52Z",
+   "n": "Ironman",
+   "out": "2026-12-06T09:01:36Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "894223678",
+   "in": "2026-12-06T06:24:32Z",
+   "n": "Stabber",
+   "out": "2026-12-06T08:50:07Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "156268658",
+   "in": "2026-12-06T07:33:11Z",
+   "n": "mcdreamy111",
+   "out": "2026-12-06T09:09:11Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "242221823",
+   "in": "2026-12-06T07:39:28Z",
+   "n": "Shin Chan",
+   "out": "2026-12-06T08:50:06Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  }
+ ],
+ "v": 1
+}
