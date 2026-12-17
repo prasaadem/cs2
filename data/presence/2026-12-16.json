@@ -1,0 +1,121 @@
+{
+ "night": "2026-12-16",
+ "sessions": [
+  {
+   "id": "859176345",
+   "in": "2026-12-17T04:35:24Z",
+   "n": "It's Thief",
+   "out": "2026-12-17T07:59:51Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "1080094440",
+   "in": "2026-12-17T04:39:59Z",
+   "n": "Sheldor",
+   "out": "2026-12-17T07:59:50Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "837983112",
+   "in": "2026-12-17T04:58:54Z",
+   "n": "KaiZen",
+   "o": 1,
+   "out": "2026-12-17T07:59:56Z",
+   "r": ""
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-17T05:03:58Z",
+   "n": "pichekistha",
+   "out": "2026-12-17T05:11:44Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "335158966",
+   "in": "2026-12-17T05:09:36Z",
+   "n": "kiiiiiira",
+   "o": 1,
+   "out": "2026-12-17T07:59:56Z",
+   "r": ""
+  },
+  {
+   "id": "887890842",
+   "in": "2026-12-17T05:10:22Z",
+   "n": "BigHero",
+   "out": "2026-12-17T07:49:37Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "867967831",
+   "in": "2026-12-17T05:16:45Z",
+   "n": "MAXROY",
+   "out": "2026-12-17T07:49:43Z",
+   "r": "NETWORK_DISCONNECT_EXITING"
+  },
+  {
+   "id": "145395478",
+   "in": "2026-12-17T05:20:56Z",
+   "n": "Beni Lava",
+   "out": "2026-12-17T07:22:08Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "80924469",
+   "in": "2026-12-17T05:27:30Z",
+   "n": "pichekistha",
+   "o": 1,
+   "out": "2026-12-17T07:59:56Z",
+   "r": ""
+  },
+  {
+   "id": "892155064",
+   "in": "2026-12-17T05:28:52Z",
+   "n": "Rat",
+   "out": "2026-12-17T07:49:38Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "87305029",
+   "in": "2026-12-17T05:28:54Z",
+   "n": "Fraggy",
+   "out": "2026-12-17T07:49:36Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "1080906432",
+   "in": "2026-12-17T05:38:50Z",
+   "n": "Ironman",
+   "out": "2026-12-17T07:49:40Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "1085341771",
+   "in": "2026-12-17T05:40:17Z",
+   "n": "blazingshack",
+   "out": "2026-12-17T07:49:35Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "894223678",
+   "in": "2026-12-17T05:47:30Z",
+   "n": "Stabber",
+   "out": "2026-12-17T07:49:44Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "156268658",
+   "in": "2026-12-17T05:58:27Z",
+   "n": "mcdreamy111",
+   "out": "2026-12-17T07:59:48Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  },
+  {
+   "id": "186183274",
+   "in": "2026-12-17T06:04:01Z",
+   "n": "whitefe@ther",
+   "out": "2026-12-17T07:59:41Z",
+   "r": "NETWORK_DISCONNECT_DISCONNECT_BY_USER"
+  }
+ ],
+ "v": 1
+}
